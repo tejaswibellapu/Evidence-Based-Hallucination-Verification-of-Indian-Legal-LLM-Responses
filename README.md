@@ -1,4 +1,5 @@
 # Evidence-Based Hallucination Verification of Indian Legal LLM Responses
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
 This repaired version keeps the project's intended stack: Sentence Transformers, FAISS, NLI, Flask, and a Manifest V3 Chrome extension.
 
