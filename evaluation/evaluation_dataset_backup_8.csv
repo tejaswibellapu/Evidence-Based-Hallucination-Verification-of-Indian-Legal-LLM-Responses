@@ -1,0 +1,9 @@
+id,claim,legal_act,expected_verdict,reference_section
+E001,"The RTE Act provides free and compulsory education to children aged 6 to 14 years.",RTE Act 2009,SUPPORTED,Section 3
+E002,"The RTE Act guarantees free and compulsory education to children aged 18 to 21 years under Section 3.",RTE Act 2009,CONTRADICTED,Section 3
+E003,"The RTE Act guarantees every child a monthly scholarship of 5000 rupees.",RTE Act 2009,INSUFFICIENT_EVIDENCE,Not identified
+E004,"The RTE Act provides free and compulsory education in a neighbourhood school until completion of elementary education.",RTE Act 2009,SUPPORTED,Section 3
+E005,"The Magistrate may pass a protection order under Section 18 of the Domestic Violence Act.",Domestic Violence Act 2005,SUPPORTED,Section 18
+E006,"Under Section 18 of the Protection of Women from Domestic Violence Act, the Magistrate may pass a protection order without giving the respondent an opportunity of being heard.",Domestic Violence Act 2005,CONTRADICTED,Section 18
+E007,"The Protection of Women from Domestic Violence Act provides for residence orders.",Domestic Violence Act 2005,SUPPORTED,Section 19
+E008,"The Domestic Violence Act guarantees every aggrieved woman a monthly payment of 50000 rupees.",Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified

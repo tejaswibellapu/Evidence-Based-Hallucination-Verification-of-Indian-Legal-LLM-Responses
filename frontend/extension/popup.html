@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal Claim Verifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="popup-page">
+  <main class="popup-shell">
+    <header class="page-header">
+      <h1>Legal Claim Verifier</h1>
+      <p>Check a legal claim against the available documents.</p>
+    </header>
+
+    <label for="claim">Claim to verify</label>
+    <textarea id="claim" placeholder="Select text on a page, or paste a claim here."></textarea>
+    <div class="input-meta">
+      <span id="charCount">0 characters</span>
+      <button id="clearBtn" class="text-button" type="button">Clear</button>
+    </div>
+
+    <button id="verifyBtn" class="primary-button" type="button">Verify Claim</button>
+    <p id="status" class="status" aria-live="polite">Select text on a page or enter a claim.</p>
+    <div id="loader" class="loader hidden" aria-label="Verifying"></div>
+
+    <section id="result" class="result-section hidden">
+      <div class="result-heading">
+        <h2>Verification Result</h2>
+        <span id="overallVerdict" class="verdict"></span>
+      </div>
+      <p id="overallExplanation" class="explanation"></p>
+      <button id="viewEvidenceBtn" class="secondary-button" type="button">View Evidence <span aria-hidden="true">→</span></button>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

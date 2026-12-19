@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #242424;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.popup-page { width: 370px; min-height: 400px; }
+.popup-shell { padding: 22px 20px 20px; }
+.page-header { border-bottom: 1px solid #8b2028; padding-bottom: 13px; margin-bottom: 20px; }
+h1 { margin: 0 0 7px; font: 600 23px Georgia, "Times New Roman", serif; }
+.page-header p { margin: 0; color: #666; line-height: 1.45; }
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+textarea {
+  display: block; width: 100%; min-height: 104px; resize: vertical;
+  padding: 11px; border: 1px solid #c9c9c9; border-radius: 5px;
+  background: #fff; color: #222; font: 14px/1.5 Arial, sans-serif;
+}
+textarea:focus { outline: 2px solid #ead7d8; border-color: #8b2028; }
+.input-meta { display: flex; justify-content: space-between; align-items: center; margin: 7px 0 15px; color: #777; font-size: 12px; }
+button { font: inherit; cursor: pointer; }
+.text-button { border: 0; padding: 2px 0; color: #8b2028; background: transparent; text-decoration: underline; }
+.primary-button, .secondary-button {
+  width: 100%; min-height: 40px; border-radius: 5px; font-weight: 600;
+}
+.primary-button { border: 1px solid #781820; background: #8b2028; color: white; }
+.primary-button:disabled { opacity: .55; cursor: not-allowed; }
+.secondary-button { margin-top: 16px; border: 1px solid #8b2028; color: #8b2028; background: white; }
+.secondary-button span { margin-left: 7px; }
+.status { min-height: 18px; margin: 10px 0 0; color: #777; font-size: 12px; }
+.status.error { color: #b42318; }
+.result-section { margin-top: 17px; padding-top: 15px; border-top: 1px solid #ddd; }
+.result-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+h2 { margin: 0; font: 600 18px Georgia, "Times New Roman", serif; }
+.verdict { display: inline-block; padding: 5px 8px; border-radius: 4px; background: #f1f1f1; color: #333; font-size: 11px; font-weight: 700; }
+.verdict.supported { color: #176b35; background: #eaf5ec; }
+.verdict.contradicted { color: #a32323; background: #faeeee; }
+.verdict.partially_supported, .verdict.insufficient_evidence { color: #815a0a; background: #fbf4df; }
+.explanation { color: #555; line-height: 1.5; margin: 12px 0 0; }
+.loader { width: 20px; height: 20px; margin: 10px auto; border: 2px solid #eee; border-top-color: #8b2028; border-radius: 50%; animation: spin .8s linear infinite; }
+.hidden { display: none !important; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Full evidence tab */
+.details-page { min-height: 100vh; background: #fff; }
+.details-shell { width: min(920px, calc(100% - 40px)); margin: 0 auto; padding: 30px 0 60px; }
+.back-link { border: 0; padding: 0; margin-bottom: 26px; color: #8b2028; background: transparent; font-size: 14px; }
+.details-title { margin: 0 0 9px; font: 600 30px Georgia, "Times New Roman", serif; }
+.details-subtitle { margin: 0 0 22px; color: #666; }
+.details-rule { height: 1px; margin-bottom: 22px; background: #8b2028; border: 0; }
+.summary-box { padding: 16px; border: 1px solid #ddd; border-radius: 5px; margin-bottom: 26px; }
+.summary-label { margin: 0 0 7px; color: #666; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.summary-claim { margin: 0 0 14px; line-height: 1.6; }
+.section-title { margin: 26px 0 12px; font: 600 21px Georgia, "Times New Roman", serif; }
+.claim-item { padding: 16px 0; border-top: 1px solid #ddd; }
+.claim-item:first-child { border-top: 0; }
+.claim-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
+.claim-text { margin: 0; line-height: 1.6; }
+.claim-explanation { margin: 9px 0 0; color: #555; line-height: 1.55; }
+.evidence-card { margin-top: 13px; border: 1px solid #d8d8d8; border-left: 3px solid #8b2028; border-radius: 4px; overflow: hidden; }
+.evidence-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 10px 12px; border-bottom: 1px solid #e2e2e2; color: #555; font-size: 13px; }
+.evidence-meta strong { color: #222; }
+.evidence-passage { margin: 0; padding: 13px; background: #fafafa; line-height: 1.65; white-space: pre-wrap; }
+.no-evidence { padding: 12px; color: #666; background: #fafafa; }
+.empty-state { padding: 18px; color: #666; border: 1px solid #ddd; border-radius: 5px; }
+@media (max-width: 600px) {
+  .details-shell { width: calc(100% - 28px); padding-top: 20px; }
+  .details-title { font-size: 25px; }
+  .claim-top { flex-direction: column; }
+}

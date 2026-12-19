@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verification Details | Legal Claim Verifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="details-page">
+  <main class="details-shell">
+    <button id="backBtn" class="back-link" type="button">← Back to Verification</button>
+    <h1 class="details-title">Verification Details</h1>
+    <p class="details-subtitle">Claim breakdown and supporting document references.</p>
+    <hr class="details-rule">
+
+    <section class="summary-box">
+      <p class="summary-label">Original claim</p>
+      <p id="originalClaim" class="summary-claim"></p>
+      <p class="summary-label">Overall verdict</p>
+      <span id="overallVerdict" class="verdict"></span>
+      <p id="overallExplanation" class="claim-explanation"></p>
+    </section>
+
+    <h2 class="section-title">Claim Breakdown</h2>
+    <section id="claimsContainer"></section>
+    <p id="emptyState" class="empty-state hidden">No claim-level breakdown was returned by the verifier.</p>
+  </main>
+  <script src="details.js"></script>
+</body>
+</html>

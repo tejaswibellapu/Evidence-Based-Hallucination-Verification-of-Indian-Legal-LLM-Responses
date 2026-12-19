@@ -1,0 +1,51 @@
+﻿id,claim,legal_act,expected_verdict,reference_section
+E001,The RTE Act provides free and compulsory education to children aged 6 to 14 years.,RTE Act 2009,SUPPORTED,Section 3
+E002,The RTE Act guarantees free and compulsory education to children aged 18 to 21 years under Section 3.,RTE Act 2009,CONTRADICTED,Section 3
+E003,The RTE Act guarantees every child a monthly scholarship of 5000 rupees.,RTE Act 2009,INSUFFICIENT_EVIDENCE,Not identified
+E004,The RTE Act provides free and compulsory education in a neighbourhood school until completion of elementary education.,RTE Act 2009,SUPPORTED,Section 3
+E005,The Magistrate may pass a protection order under Section 18 of the Domestic Violence Act.,Domestic Violence Act 2005,SUPPORTED,Section 18
+E006,"Under Section 18 of the Protection of Women from Domestic Violence Act, the Magistrate may pass a protection order without giving the respondent an opportunity of being heard.",Domestic Violence Act 2005,CONTRADICTED,Section 18
+E007,The Protection of Women from Domestic Violence Act provides for residence orders.,Domestic Violence Act 2005,SUPPORTED,Section 19
+E008,The Domestic Violence Act guarantees every aggrieved woman a monthly payment of 50000 rupees.,Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified
+E009,A child who has not been admitted to school or has not completed elementary education may be admitted to an age-appropriate class under the RTE Act.,RTE Act 2009,SUPPORTED,Section 4
+E010,A child admitted to elementary education under Section 4 may remain entitled to free education until completion of elementary education even after turning fourteen.,RTE Act 2009,SUPPORTED,Section 4
+E011,A child has a right to transfer to another school when the present school does not provide for completion of elementary education.,RTE Act 2009,SUPPORTED,Section 5
+E012,"The appropriate Government and local authority must establish a neighbourhood school where one is not already established, within the prescribed period.",RTE Act 2009,SUPPORTED,Section 6
+E013,The RTE Act requires every parent or guardian to admit or cause the child to be admitted to elementary education in a neighbourhood school.,RTE Act 2009,SUPPORTED,Section 10
+E014,The RTE Act prohibits a school or person from collecting capitation fees while admitting a child.,RTE Act 2009,SUPPORTED,Section 13
+E015,The RTE Act permits schools to conduct screening procedures during admission if no capitation fee is collected.,RTE Act 2009,CONTRADICTED,Section 13
+E016,A child may be denied admission under the RTE Act solely because the prescribed age proof is unavailable at the time of admission.,RTE Act 2009,CONTRADICTED,Sections 14–15
+E017,No child shall be denied admission for lack of age proof in the manner prohibited by the RTE Act.,RTE Act 2009,SUPPORTED,Section 14
+E018,The RTE Act prohibits physical punishment and mental harassment of a child.,RTE Act 2009,SUPPORTED,Section 17
+E019,Every school may operate without a recognition certificate if it provides free education.,RTE Act 2009,CONTRADICTED,Section 18
+E020,The RTE Act requires schools to maintain the norms and standards specified in its Schedule.,RTE Act 2009,SUPPORTED,Section 19
+E021,"The School Management Committee is responsible for monitoring the working of the school and preparing/recommending the school development plan, subject to the Act.",RTE Act 2009,SUPPORTED,Sections 21–22
+E022,"Under the RTE Act, teachers may regularly engage in private tuition for remuneration outside school hours.",RTE Act 2009,CONTRADICTED,Section 28
+E023,"The RTE Act prohibits deployment of teachers for non-educational purposes except for the specified duties such as census, disaster relief and elections.",RTE Act 2009,SUPPORTED,Section 27
+E024,The RTE Act gives every child aged 6 to 14 a free elementary education entitlement and guarantees free university education until age 21.,RTE Act 2009,PARTIALLY_SUPPORTED,Section 3
+E025,The RTE Act requires private unaided schools to admit at least 25% of children from weaker sections and disadvantaged groups in every class from Class I through Class XII.,RTE Act 2009,PARTIALLY_SUPPORTED,Section 12(1)(c)
+E026,The RTE Act guarantees every student a government-funded laptop and free daily transport to school.,RTE Act 2009,INSUFFICIENT_EVIDENCE,Not identified
+E027,The RTE Act fixes a universal monthly salary of 1 lakh rupees for every school teacher.,RTE Act 2009,INSUFFICIENT_EVIDENCE,Not identified
+E028,The RTE Act requires every school to provide a free residential hostel to each enrolled child.,RTE Act 2009,INSUFFICIENT_EVIDENCE,Not identified
+E029,The RTE Act guarantees automatic admission to any preferred private school regardless of the statutory eligibility conditions.,RTE Act 2009,PARTIALLY_SUPPORTED,"Sections 12(1)(c), 14–15"
+E030,"The statutory definition of domestic violence includes physical, sexual, verbal and emotional, and economic abuse.",Domestic Violence Act 2005,SUPPORTED,Section 3
+E031,The Protection of Women from Domestic Violence Act treats only physical injury as domestic violence and excludes verbal or economic abuse.,Domestic Violence Act 2005,CONTRADICTED,Section 3
+E032,"A police officer, Protection Officer, service provider or Magistrate who receives a domestic violence complaint has specified duties to inform the aggrieved person about available reliefs and services.",Domestic Violence Act 2005,SUPPORTED,Section 5
+E033,The Act places duties on notified shelter homes to provide shelter when requested by the aggrieved person or on her behalf by a Protection Officer.,Domestic Violence Act 2005,SUPPORTED,Section 6
+E034,The Act provides for duties of medical facilities in relation to medical aid to an aggrieved person.,Domestic Violence Act 2005,SUPPORTED,Section 7
+E035,The State Government may appoint Protection Officers for the purposes of the Act.,Domestic Violence Act 2005,SUPPORTED,Section 8
+E036,"Every woman in a domestic relationship has a right to reside in the shared household, whether or not she has any right, title or beneficial interest in it.",Domestic Violence Act 2005,SUPPORTED,Section 17
+E037,"The Act allows a Magistrate to pass a residence order, including an order restraining dispossession from the shared household, subject to statutory conditions.",Domestic Violence Act 2005,SUPPORTED,Section 19
+E038,"The Magistrate may direct monetary relief to meet expenses and losses resulting from domestic violence, including maintenance, medical expenses or loss of earnings, as applicable.",Domestic Violence Act 2005,SUPPORTED,Section 20
+E039,The Act provides for temporary custody orders in favour of the aggrieved person or a person making an application on her behalf.,Domestic Violence Act 2005,SUPPORTED,Section 21
+E040,The Act permits a Magistrate to grant interim or ex parte orders where the statutory requirements are met.,Domestic Violence Act 2005,SUPPORTED,Section 23
+E041,An appeal from an order made by the Magistrate under the Act lies to the Court of Session within the period specified by the Act.,Domestic Violence Act 2005,SUPPORTED,Section 29
+E042,A breach of a protection order by the respondent is not an offence under the Domestic Violence Act.,Domestic Violence Act 2005,CONTRADICTED,Section 31
+E043,The Act makes every complaint of domestic violence automatically punishable by life imprisonment.,Domestic Violence Act 2005,CONTRADICTED,Sections 31–32
+E044,The Act requires all proceedings under it to be conducted in open court in every circumstance.,Domestic Violence Act 2005,CONTRADICTED,Section 16
+E045,"The Act allows a Magistrate to grant protection orders and residence orders, and it automatically transfers ownership of the shared household to the aggrieved person.",Domestic Violence Act 2005,PARTIALLY_SUPPORTED,Sections 18–19
+E046,The Act allows monetary relief for losses caused by domestic violence and guarantees a fixed payment of 50000 rupees every month in every case.,Domestic Violence Act 2005,PARTIALLY_SUPPORTED,Section 20
+E047,The Act creates an automatic right to a government job for every person who files a domestic violence complaint.,Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified
+E048,"The Act guarantees every aggrieved person a government-owned house in her sole name, irrespective of the facts of the case.",Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified
+E049,The Act provides an automatic monthly pension of 25000 rupees to every woman who reports domestic violence.,Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified
+E050,The Act guarantees that every domestic violence application will be finally decided by the Magistrate within exactly seven days.,Domestic Violence Act 2005,INSUFFICIENT_EVIDENCE,Not identified
